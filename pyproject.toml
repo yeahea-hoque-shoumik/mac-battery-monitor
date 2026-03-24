@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mac-battery-monitor"
+version = "0.1.0"
+description = "Real-time battery charging speed monitor for macOS"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+keywords = ["battery", "macos", "monitor", "cli"]
+classifiers = [
+    "Environment :: Console",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+]
+
+[project.scripts]
+battery-monitor = "battery_monitor:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["battery_monitor*"]

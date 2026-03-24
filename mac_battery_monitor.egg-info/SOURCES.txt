@@ -1,0 +1,9 @@
+README.md
+pyproject.toml
+battery_monitor/__init__.py
+battery_monitor/monitor.py
+mac_battery_monitor.egg-info/PKG-INFO
+mac_battery_monitor.egg-info/SOURCES.txt
+mac_battery_monitor.egg-info/dependency_links.txt
+mac_battery_monitor.egg-info/entry_points.txt
+mac_battery_monitor.egg-info/top_level.txt
